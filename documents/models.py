@@ -9,7 +9,7 @@ class Document(models.Model):
     )
     title = models.CharField(max_length=220, default="Title")
     content = models.TextField(blank=True, default="")
-    active_at = models.DateTimeField(auto_now=True)
+    active_at = models.DateTimeField(auto_now_add=True)
     created_at = models.DateTimeField(auto_now_add=True)
 
     def __str__(self):
